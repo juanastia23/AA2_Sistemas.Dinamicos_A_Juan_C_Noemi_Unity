@@ -166375,14 +166375,14 @@ Transform:
   - {fileID: 1895852306}
   - {fileID: 1088254356}
   - {fileID: 997196493}
+  - {fileID: 1636595721}
+  - {fileID: 1266370740}
   - {fileID: 597716287}
   - {fileID: 1818644436}
   - {fileID: 2026283719}
   - {fileID: 157869667}
   - {fileID: 36774497}
   - {fileID: 1319094502}
-  - {fileID: 1636595721}
-  - {fileID: 1266370740}
   - {fileID: 1948557165}
   - {fileID: 654323358}
   - {fileID: 807843297}
@@ -302505,7 +302505,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1301886045}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 0.98607916, b: 0.9481132, a: 1}
   m_Intensity: 2
@@ -302557,7 +302557,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 1
   m_LightUnit: 1
   m_LuxAtDistance: 1
