@@ -98,6 +98,10 @@ Material:
         m_Texture: {fileID: 2800000, guid: 998ab74471d0e2e48b780e72c687799b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Normal:
         m_Texture: {fileID: 2800000, guid: 76798a4cc54082d47a24935f5793c71a, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -229,6 +233,8 @@ Material:
     - _HeightTessAmplitude: 2
     - _HeightTessCenter: 0.5
     - _InitialBend: 1
+    - _InteractionRadius: 1
+    - _InteractorPosition: 0
     - _InvTilingScale: 1
     - _InvertBackfaceNormal: 0
     - _Ior: 1
@@ -301,6 +307,10 @@ Material:
     - _WindColorMix: 1
     - _WindColorThreshold: 0.3
     - _WindNormalInfluence: 0
+    - _WindScale: 1
+    - _WindSpeed: 1
+    - _WindStrenght: 0.5
+    - _Wind_Speed: 1
     - _WorkflowMode: 0
     - _ZTest: 4
     - _ZTestDepthEqualForOpaque: 3
@@ -320,6 +330,7 @@ Material:
     - _EmissiveColor: {r: 0, g: 0, b: 0, a: 1}
     - _EmissiveColorLDR: {r: 0, g: 0, b: 0, a: 1}
     - _HealthyColor: {r: 1, g: 1, b: 1, a: 1}
+    - _InteractionPosition: {r: 0, g: 0, b: 0, a: 0}
     - _InvPrimScale: {r: 1, g: 1, b: 0, a: 0}
     - _IridescenceThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
     - _NewNormal: {r: 0, g: 0, b: 0, a: 0}
@@ -333,5 +344,6 @@ Material:
     - _UVMappingMaskEmissive: {r: 1, g: 0, b: 0, a: 0}
     - _VertexNormalMultiply: {r: 0, g: 0, b: 0, a: 0}
     - _WindColorInfluence: {r: 0.315, g: 0.5, b: 0.5, a: 0}
+    - _WindDirection: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
