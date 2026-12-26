@@ -277828,7 +277828,7 @@ Transform:
   m_GameObject: {fileID: 1194436076}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 168.875, y: 45.279, z: 111.31}
+  m_LocalPosition: {x: 173.31, y: 46.56, z: 106.86}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -332000,9 +332000,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WindSimulationSystem
   brush: {fileID: 1194436080}
-  radius: 4
+  windRadius: 2
+  windEffectTime: 1
+  windDirectionRotation: 0
+  strength: 1.5
   interactionStrength: 2
-  recoveryTime: 2
+  windSpeed: 1
+  turbulance: 0
   influence: 0
 --- !u!4 &1427010497
 Transform:
